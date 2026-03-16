@@ -13,7 +13,7 @@ export const LoadingFallback = () => {
 export const ComponentLoader = () => {
   return (
     <div className="flex items-center justify-center p-8">
-      <Spin />
+      <Spin style={{ color: "#f97316" }} />
     </div>
   );
 };

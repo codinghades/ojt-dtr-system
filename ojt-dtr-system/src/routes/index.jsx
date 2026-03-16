@@ -8,6 +8,7 @@ import LoadingFallback from "../components/LoadingFallback";
 
 // Lazy load pages
 const LandingPage = lazy(() => import("../pages/landing-page/LandingPage"));
+const Login = lazy(() => import("../components/login-register/Login"));
 // const Register = lazy(() => import("../pages/Register"));
 // const AdminRoute = lazy(() => import("./pageRoutes/AdminRoute"));
 const NotFound = lazy(() => import("../pages/NotFound"));
@@ -29,6 +30,16 @@ const RootRoutes = () => {
           <Layout>
             <Suspense fallback={<LoadingFallback />}>
               <LandingPage />
+            </Suspense>
+          </Layout>
+        ),
+      },
+      {
+        path: "/login",
+        element: (
+          <Layout>
+            <Suspense fallback={<LoadingFallback />}>
+              <Login />
             </Suspense>
           </Layout>
         ),
