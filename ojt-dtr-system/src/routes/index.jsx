@@ -7,9 +7,9 @@ import {
 import LoadingFallback from "../components/LoadingFallback";
 
 // Lazy load pages
-const LandingPage = lazy(() => import("../pages/LandingPage"));
-const Register = lazy(() => import("../pages/Register"));
-const AdminRoute = lazy(() => import("./pageRoutes/AdminRoute"));
+const LandingPage = lazy(() => import("../pages/landing-page/LandingPage"));
+// const Register = lazy(() => import("../pages/Register"));
+// const AdminRoute = lazy(() => import("./pageRoutes/AdminRoute"));
 const NotFound = lazy(() => import("../pages/NotFound"));
 
 // Layout component with scroll restoration
@@ -33,26 +33,26 @@ const RootRoutes = () => {
           </Layout>
         ),
       },
-      {
-        path: "/register",
-        element: (
-          <Layout>
-            <Suspense fallback={<LoadingFallback />}>
-              <Register />
-            </Suspense>
-          </Layout>
-        ),
-      },
-      {
-        path: "/admin/*",
-        element: (
-          <Layout>
-            <Suspense fallback={<LoadingFallback />}>
-              <AdminRoute />
-            </Suspense>
-          </Layout>
-        ),
-      },
+      // {
+      //   path: "/register",
+      //   element: (
+      //     <Layout>
+      //       <Suspense fallback={<LoadingFallback />}>
+      //         <Register />
+      //       </Suspense>
+      //     </Layout>
+      //   ),
+      // },
+      // {
+      //   path: "/login",
+      //   element: (
+      //     <Layout>
+      //       <Suspense fallback={<LoadingFallback />}>
+      //         <Register />
+      //       </Suspense>
+      //     </Layout>
+      //   ),
+      // },
       {
         path: "*",
         element: (
